@@ -1,3 +1,4 @@
-Capitulo1:Introducción a git
-Capitulo2:Flujo de trabajo basico
-capitulo3:repositorios remotos
+capitulo1:introducción a git
+Capítulo 2: Flujo de trabajo básico
+Capítulo 3: Gestión de ramas
+Capítulo 4: Repositorios remotos
